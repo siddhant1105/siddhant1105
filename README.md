@@ -28,4 +28,4 @@ InsureLake (data platform) ──> loan-approval-service (ML on the data)
 ![Apache Spark](https://img.shields.io/badge/Spark-E25A1C?logo=apachespark&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?logo=docker&logoColor=white)
 
-📫 Reach me: [LinkedIn](YOUR_LINKEDIN_URL)
+📫 Reach me: [LinkedIn](https://www.linkedin.com/in/siddhantpillai/)
